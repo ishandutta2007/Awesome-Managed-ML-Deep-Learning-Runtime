@@ -2,6 +2,15 @@
 
 ![Banner](assets/banner.svg)
 
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
+
+<p align="right">
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 ## 📈 Sector Overview & Market Dynamics
 
 The **Managed ML & Deep Learning Runtime** market is estimated at **$15–20B ARR (2024)** and growing at **~25% CAGR**, driven by enterprise GenAI adoption, GPU scarcity, and the shift from DIY Kubernetes to fully managed AI infrastructure. The sector is **moderately concentrated**—the top 3 cloud hyperscalers (AWS, Google, Azure) plus Databricks command ~60% of enterprise spend, but a vibrant long tail of specialist platforms (Modal, Lightning AI, Anyscale, Saturn Cloud, Paperspace) and open-source projects (Ray, vLLM, SGLang, OME) keeps innovation distributed and pricing competitive. No single winner-take-all dynamic has emerged; multi-cloud and hybrid deployments are the norm.
@@ -82,6 +91,26 @@ The **Managed ML & Deep Learning Runtime** market is estimated at **$15–20B AR
 - **OME is v0.1.1 with production deployments**: Despite the early version number, OME reports production deployments with large-scale LLM workloads, v1beta1 API, and high availability mode. Evaluate against your Kubernetes maturity.
 
 ---
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Managed-ML-Deep-Learning-Runtime&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Managed-ML-Deep-Learning-Runtime&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Managed-ML-Deep-Learning-Runtime&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Managed-ML-Deep-Learning-Runtime&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for checking out **Awesome-Managed-ML-Deep-Learning-Runtime**! If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own use
+- 🔗 **Sharing** it with your network
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this project alive and helps more ML engineers discover the best managed ML and deep learning runtimes!
 
 ---
 
