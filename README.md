@@ -36,7 +36,7 @@ The **Managed ML & Deep Learning Runtime** market is estimated at **$15–20B AR
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[huggingface/transformers](https://github.com/huggingface/transformers)** | [![Stars](https://img.shields.io/github/stars/huggingface/transformers?style=social&color=white)](https://github.com/huggingface/transformers/stargazers) **170,168** | State-of-the-art ML library for NLP, CV, Audio, and Multimodal. 2000+ pretrained models, unified API, training/inference pipelines. The foundation of modern open-source AI. |
 | **[vllm-project/vllm](https://github.com/vllm-project/vllm)** | [![Stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers) **99,362** | High-throughput LLM inference engine with PagedAttention, continuous batching, tensor parallelism, quantization (AWQ, GPTQ), and OpenAI-compatible API. Production-ready. |
