@@ -185,7 +185,7 @@
 
   <!-- Title - FOREGROUND -->
   <text x="640" y="135" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#textGradient)" filter="url(#textGlow)" letter-spacing="1.5">
-    Awesome Managed ML & DL Runtime
+    Awesome Managed ML &amp; DL Runtime
   </text>
 
   <!-- Subtitle - FOREGROUND -->
